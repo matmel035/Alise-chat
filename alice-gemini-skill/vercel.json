@@ -1,0 +1,3 @@
+{
+  "rewrites": [{ "source": "/health", "destination": "/api/webhook?health=1" }]
+}

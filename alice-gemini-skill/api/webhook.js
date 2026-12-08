@@ -51,6 +51,10 @@ async function sendTelegram(text, token, chatId) {
 }
 
 export default async function handler(req, res) {
+  // GET /api/webhook?health=1 — простая проверка, что сервер жив
+  if (req.method === 'GET') {
+    return res.status(200).json({ ok: true, gemini: !!process.env.GEMINI_API_KEY });
+  }
   try {
     const body = req.body;
     const userText = (body.request?.command || '').trim();

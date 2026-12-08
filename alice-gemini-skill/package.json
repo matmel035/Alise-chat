@@ -1,0 +1,8 @@
+{
+  "name": "alice-gemini-skill",
+  "version": "1.0.0",
+  "description": "Вебхук навыка Яндекс.Алисы: Gemini + поиск Serper + Telegram (serverless, для Vercel)",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
